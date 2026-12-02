@@ -6,12 +6,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Construção Sustentável | Ideias e Inovação</title>
+<meta name="description" content="Conheça tijolos ecológicos, pisos intertravados, canaletas e novas soluções para construção sustentável.">
+<meta name="theme-color" content="#ffffff">
 
 <style>
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
@@ -53,6 +59,7 @@ main {
 .intro small {
   color: #888;
   letter-spacing: 3px;
+  font-size: 11px;
 }
 
 .intro h1 {
@@ -93,12 +100,24 @@ main {
   margin-bottom: 25px;
 }
 
-.projeto img {
+.galeria {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.galeria img {
   width: 100%;
-  height: auto;
+  height: 310px;
+  object-fit: cover;
   display: block;
-  margin-bottom: 22px;
   background: #eee;
+}
+
+.galeria img:first-child {
+  grid-column: span 2;
+  height: 520px;
 }
 
 .descricao {
@@ -114,6 +133,22 @@ main {
   margin-top: 35px;
 }
 
+.destaque {
+  margin-top: 45px;
+  padding: 35px;
+  background: #f7f7f7;
+}
+
+.destaque h3 {
+  font-size: 23px;
+  margin-bottom: 15px;
+}
+
+.destaque p {
+  color: #666;
+  line-height: 1.8;
+}
+
 footer {
   padding: 60px 20px;
   border-top: 1px solid #eee;
@@ -127,7 +162,11 @@ footer {
   }
 
   .logo {
-    font-size: 16px;
+    font-size: 15px;
+  }
+
+  header a {
+    font-size: 11px;
   }
 
   main {
@@ -138,8 +177,26 @@ footer {
     margin-bottom: 90px;
   }
 
+  .intro h1 {
+    letter-spacing: -2px;
+  }
+
   .projeto {
     margin-bottom: 100px;
+  }
+
+  .galeria {
+    grid-template-columns: 1fr;
+  }
+
+  .galeria img,
+  .galeria img:first-child {
+    grid-column: auto;
+    height: 280px;
+  }
+
+  .destaque {
+    padding: 23px;
   }
 }
 </style>
@@ -171,10 +228,7 @@ footer {
 
 <div id="materias">
 
-<!-- =================================== -->
-<!-- MATÉRIA 01 - TIJOLO ECOLÓGICO       -->
-<!-- TROQUE OS LINKS DAS FOTOS AQUI      -->
-<!-- =================================== -->
+<!-- MATÉRIA 01 -->
 
 <section class="projeto">
 
@@ -184,11 +238,15 @@ footer {
 
   <div class="categoria">MATERIAIS · INOVAÇÃO · ALVENARIA</div>
 
-  <!-- FOTO 01 - TIJOLO ECOLÓGICO -->
-  <img src="https://raw.githubusercontent.com/walker484/Sustetavel/refs/heads/main/1796168560662.jpg" alt="Projeto de construção">
+  <div class="galeria">
 
-  <!-- FOTO 02 - TIJOLO ECOLÓGICO -->
-  <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=1200" alt="Arquitetura">
+    <img src="https://raw.githubusercontent.com/walker484/Sustetavel/refs/heads/main/1796168560662.jpg" alt="Tijolo ecológico">
+
+    <img src="https://raw.githubusercontent.com/walker484/Sustetavel/refs/heads/main/1796168558310.jpg" alt="Construção com tijolo ecológico">
+
+    <img src="https://raw.githubusercontent.com/walker484/Sustetavel/refs/heads/main/1796168547516.jpg" alt="Material de construção sustentável">
+
+  </div>
 
   <p class="descricao">
     O tijolo ecológico é uma alternativa aos métodos
@@ -216,10 +274,7 @@ footer {
 </section>
 
 
-<!-- =================================== -->
-<!-- MATÉRIA 02 - PISO INTERTRAVADO      -->
-<!-- TROQUE OS LINKS DAS FOTOS AQUI      -->
-<!-- =================================== -->
+<!-- MATÉRIA 02 -->
 
 <section class="projeto">
 
@@ -229,11 +284,13 @@ footer {
 
   <div class="categoria">PAVIMENTAÇÃO · INFRAESTRUTURA</div>
 
-  <!-- FOTO 03 - PISO -->
-  <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?w=1200" alt="Projeto arquitetônico">
+  <div class="galeria">
 
-  <!-- FOTO 04 - PISO -->
-  <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1200" alt="Obra">
+    <img src="https://raw.githubusercontent.com/walker484/Sustetavel/refs/heads/main/1796168544371.jpg" alt="Piso intertravado">
+
+    <img src="https://raw.githubusercontent.com/walker484/Sustetavel/refs/heads/main/1796168541094.jpg" alt="Pavimentação">
+
+  </div>
 
   <p class="descricao">
     O piso intertravado é formado por peças de concreto
@@ -252,10 +309,7 @@ footer {
 </section>
 
 
-<!-- =================================== -->
-<!-- MATÉRIA 03 - CANALETAS              -->
-<!-- TROQUE OS LINKS DAS FOTOS AQUI      -->
-<!-- =================================== -->
+<!-- MATÉRIA 03 -->
 
 <section class="projeto">
 
@@ -265,11 +319,13 @@ footer {
 
   <div class="categoria">ALVENARIA · MATERIAIS</div>
 
-  <!-- FOTO 05 - CANALETAS -->
-  <img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?w=1200" alt="Construção">
+  <div class="galeria">
 
-  <!-- FOTO 06 - CANALETAS -->
-  <img src="https://images.unsplash.com/photo-1590644365607-1c5a5a4d7d4e?w=1200" alt="Materiais">
+    <img src="https://raw.githubusercontent.com/walker484/Sustetavel/refs/heads/main/1796168536376.jpg" alt="Canaletas ecológicas">
+
+    <img src="https://raw.githubusercontent.com/walker484/Sustetavel/refs/heads/main/1796168530219.jpg" alt="Alvenaria sustentável">
+
+  </div>
 
   <p class="descricao">
     As canaletas são elementos utilizados na construção
@@ -288,10 +344,7 @@ footer {
 </section>
 
 
-<!-- =================================== -->
-<!-- MATÉRIA 04 - ECONOMIA               -->
-<!-- TROQUE OS LINKS DAS FOTOS AQUI      -->
-<!-- =================================== -->
+<!-- MATÉRIA 04 -->
 
 <section class="projeto">
 
@@ -301,11 +354,13 @@ footer {
 
   <div class="categoria">ECONOMIA · COMPARAÇÃO · PROJETOS</div>
 
-  <!-- FOTO 07 - COMPARAÇÃO -->
-  <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200" alt="Casa moderna">
+  <div class="galeria">
 
-  <!-- FOTO 08 - COMPARAÇÃO -->
-  <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=1200" alt="Arquitetura sustentável">
+    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200" alt="Casa moderna">
+
+    <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=1200" alt="Arquitetura sustentável">
+
+  </div>
 
   <p class="descricao">
     Será que construir de maneira sustentável custa
@@ -324,10 +379,7 @@ footer {
 </section>
 
 
-<!-- =================================== -->
-<!-- MATÉRIA 05 - NOVAS IDEIAS           -->
-<!-- TROQUE OS LINKS DAS FOTOS AQUI      -->
-<!-- =================================== -->
+<!-- MATÉRIA 05 -->
 
 <section class="projeto">
 
@@ -337,11 +389,13 @@ footer {
 
   <div class="categoria">TECNOLOGIA · CURIOSIDADES · INOVAÇÃO</div>
 
-  <!-- FOTO 09 - INOVAÇÃO -->
-  <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=1200" alt="Arquitetura moderna">
+  <div class="galeria">
 
-  <!-- FOTO 10 - INOVAÇÃO -->
-  <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=1200" alt="Projeto arquitetônico">
+    <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=1200" alt="Arquitetura moderna">
+
+    <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=1200" alt="Projeto arquitetônico">
+
+  </div>
 
   <p class="descricao">
     Novos materiais, sistemas construtivos e ideias
@@ -361,13 +415,31 @@ footer {
 </section>
 
 </div>
+
+<section class="destaque">
+
+  <h3>Construir melhor começa com conhecimento.</h3>
+
+  <p>
+    A construção sustentável envolve planejamento,
+    escolha consciente de materiais, aproveitamento
+    de recursos e qualidade na execução.
+    Nosso objetivo é apresentar ideias e soluções
+    que possam transformar a maneira de construir.
+  </p>
+
+</section>
+
 </main>
 
 <footer>
+
   <h3>CONSTRUÇÃO SUSTENTÁVEL</h3>
+
   <p style="margin-top:12px">
     Ideias, conhecimento e inovação para construir melhor.
   </p>
+
 </footer>
 
 </body>
